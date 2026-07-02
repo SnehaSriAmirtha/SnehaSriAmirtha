@@ -1,5 +1,6 @@
-## Hi there 👋
+## Senior Hardware Design Engineer at Qualcomm with 4 years of experience in RTL Design and ASIC development.
 
+Architected the Coexistence Manager IP enabling seamless UWB, Bluetooth, and multi‑generation WLAN integration. Collaborated across teams to resolve SOD, SW, VI, and DV challenges, ensuring reliable outcomes. Proficient in Lint, RDC, and CDC checks for robust sign‑off. Skilled in microarchitecture specification, translating design intent into synthesis‑friendly RTL. Strong foundation in logic design and digital architecture, delivering scalable, power‑efficient solutions. Driven to innovate in next‑gen semiconductor technologies through advanced hardware architectures and cross‑domain collaboration.
 <!--
 **SnehaSriAmirtha/SnehaSriAmirtha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
